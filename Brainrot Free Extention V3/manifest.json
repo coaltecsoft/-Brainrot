@@ -29,9 +29,8 @@
     "default_popup": "popup.html",
     "default_title": "YouTube Cleaner"
 
-  },
-  
-  "background": {
-    "service_worker": "background.js"
   }
+
+  
+  
 }
